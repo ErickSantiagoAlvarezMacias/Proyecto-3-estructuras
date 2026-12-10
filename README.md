@@ -37,7 +37,7 @@ Se recomienda Python 3.10 o superior:
 ![Prototipo del mecanismo Scott Russell](img/proto.jpeg)
 
 ### Resultados experimentales
-![Gráficas de cinemática y métricas RMSE](img/imagen.jpg)
+![Gráficas de cinemática y métricas RMSE](img/imagen.png)
 ```bash
 git clone [https://github.com/](https://github.com/)[tu-usuario]/Proyecto-3-estructuras.git
 cd Proyecto-3-estructuras
