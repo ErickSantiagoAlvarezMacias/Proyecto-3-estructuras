@@ -49,7 +49,7 @@ python ARCHIVOS/interfaz_mecanismo.py
 ![Prototipo del mecanismo Scott Russell](img/proto.jpeg)
 
 ### Resultados experimentales
-![Gráficas de cinemática y métricas RMSE](img/imagen_2.jpg)
+![Gráficas de cinemática y métricas RMSE](img/imagen.png)
 
 ## Uso de herramientas de Inteligencia Artificial
 - **Porcentaje estimado generado/asistido por IA:** 70%
