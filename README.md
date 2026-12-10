@@ -3,7 +3,7 @@
 Control, adquisición de datos a **200 Hz**, control de actuador y análisis cinemático de un mecanismo **Scott Russell** ($a = 6\text{ in} = 152.4\text{ mm}$) con **ESP32-S3**, encoder magnético **AS5600**, sensor láser **VL53L0X** y puente H **L298N**, adaptado para el curso de Estructuras de Datos.
 
 ## Presentación en video (máx. 5 minutos)
-- **Enlace al video:** `[Pegar aquí el enlace de YouTube o Drive]`
+- **Enlace al video:** ``
 
 ## Contenido del repositorio
 - `ARCHIVOS/interfaz_mecanismo.py`: Interfaz gráfica de escritorio en Python (`Tkinter` + `Matplotlib`) para conexión serial, monitoreo en vivo, control de movimiento/PWM, filtrado Savitzky-Golay, cálculo de métricas RMSE y exportación (`CSV` y `PNG`/`PDF`).
