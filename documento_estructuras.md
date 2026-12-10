@@ -28,5 +28,5 @@ Este documento explica el porqué y el cómo se utilizan las estructuras de dato
 ---
 
 ## 3. Declaración de uso de Inteligencia Artificial
-- **Porcentaje estimado generado/asistido por IA:** `[Indicar porcentaje, por ejemplo: 50% - 60%]`
+- **Porcentaje estimado generado/asistido por IA:** un 70% 
 - **Descripción del aporte:** Se emplearon herramientas de IA como apoyo en la estructuración de la interfaz en Tkinter, asistencia en rutinas de procesamiento/gráficas y redacción de documentación. El diseño físico del banco Scott Russell, la integración electrónica, la calibración experimental, las pruebas T1–T7 y la validación física del modelo cinemático fueron desarrollados por el equipo.
