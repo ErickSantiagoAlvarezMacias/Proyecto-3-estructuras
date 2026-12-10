@@ -28,8 +28,22 @@ El sistema integra estructuras lineales en su flujo de adquisición y procesamie
 ### 1. Entorno de Python (interfaz gráfica)
 Se recomienda Python 3.10 o superior:
 
+## Evidencias del proyecto
+
+### Esquema del mecanismo
+![Esquema del mecanismo Scott Russell](img/Mecanismo.jpeg)
+
+### Prototipo físico
+![Prototipo del mecanismo Scott Russell](img/proto.jpeg)
+
+### Resultados experimentales
+![Gráficas de cinemática y métricas RMSE](img/imagen_2.jpg)
 ```bash
 git clone [https://github.com/](https://github.com/)[tu-usuario]/Proyecto-3-estructuras.git
 cd Proyecto-3-estructuras
 pip install -r requirements.txt
 python ARCHIVOS/interfaz_mecanismo.py
+
+
+
+
